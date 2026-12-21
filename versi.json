@@ -1,8 +1,8 @@
 {
-  "stabil": "1.0.0",
+  "stabil": "1.1.0",
   "tanggal": "2026-12-21",
-  "ringkasan": "Rilis pertama Rapikola untuk sekolah.",
-  "perluDeployRules": true,
+  "ringkasan": "Impor guru dan staf dari Excel, dan Langkah awal bisa dibuka lagi.",
+  "perluDeployRules": false,
   "perluMigrasi": [],
   "penting": false,
   "panduan": "https://github.com/rapikola/rapikola/blob/stabil/docs/panduan-pembaruan.md"
