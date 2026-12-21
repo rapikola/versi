@@ -1,7 +1,7 @@
 {
-  "stabil": "1.1.0",
+  "stabil": "1.2.0",
   "tanggal": "2026-12-21",
-  "ringkasan": "Impor guru dan staf dari Excel, dan Langkah awal bisa dibuka lagi.",
+  "ringkasan": "Menu Panduan di aplikasi untuk admin, guru, dan siswa, serta tutorial layanan pilihan.",
   "perluDeployRules": false,
   "perluMigrasi": [],
   "penting": false,
